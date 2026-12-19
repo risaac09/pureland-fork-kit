@@ -8,7 +8,7 @@ FT-001 is a maintainer-side, AI-assisted partial dry run of [the journey](../../
 |---|---|
 | Record ID | FT-001 |
 | Kit version | 62259ec, 2026-08-24 |
-| Status | Partial execution; adaptation executed; follow-up open through 2026-11-22 |
+| Status | Partial execution; adaptation executed; follow-up closed-unmeasurable, window through 2026-11-22 |
 | Scope | Whole journey |
 | Assessor | An AI agent, Claude Code, directed by the Alchemy owner and PureLand maintainer |
 | Assessor relationship | Maintainer-side; not independent |
@@ -111,7 +111,7 @@ FT-001 did not predefine a person-level agency action. After analysis, the adapt
 | Operational definition | Submit a correction or field report through the named GitHub issue route and receive a maintainer response without relying on a pull request |
 | Predefined before analysis | No |
 | Baseline | Zero inbound field reports; pull requests deprioritized; no dedicated inbound route documented |
-| Follow-up | Pending through 2026-11-22 |
+| Follow-up | `unmeasurable`; the window through 2026-11-22 closed without a reading |
 
 FT-001 also lacked a predeclared materiality rule for exposure, extractability, or shifted burden. The follow-up cannot turn those missing readings into favorable evidence.
 
@@ -119,11 +119,11 @@ FT-001 also lacked a predeclared materiality rule for exposure, extractability, 
 
 | Affected group | Baseline reading | Follow-up status |
 |---|---|---|
-| Local-tool users | Content remained in the user's browser or vault; users paid time and possible loss created by settle, body-check, and decay rules | Public-issue exposure, reuse paths, and correction effort pending |
-| Funnel visitors | Optional email could pass to the host page; the embedded app did not store it | Adaptation not tested with funnel visitors; outcome pending |
-| Past buyers | No buyer record entered the test; buyers had paid $29 for the earlier product before the concept returned free | Adaptation not tested with past buyers; outcome pending |
-| Embodied-service users | Reflections passed to a named model provider without worker-side storage; provider-side behavior was not inspected | Adaptation not tested with service users; outcome pending |
-| Maintainer | Public repository and design account were exposed; the maintainer directed and reviewed the work | Triage burden, criticism exposure, and implied support expectations pending |
+| Local-tool users | Content remained in the user's browser or vault; users paid time and possible loss created by settle, body-check, and decay rules | Public-issue exposure, reuse paths, and correction effort unmeasurable |
+| Funnel visitors | Optional email could pass to the host page; the embedded app did not store it | Adaptation not tested with funnel visitors; outcome unmeasurable |
+| Past buyers | No buyer record entered the test; buyers had paid $29 for the earlier product before the concept returned free | Adaptation not tested with past buyers; outcome unmeasurable |
+| Embodied-service users | Reflections passed to a named model provider without worker-side storage; provider-side behavior was not inspected | Adaptation not tested with service users; outcome unmeasurable |
+| Maintainer | Public repository and design account were exposed; the maintainer directed and reviewed the work | Triage burden, criticism exposure, and implied support expectations unmeasurable |
 
 No affected-party follow-up result is available. The record therefore makes no finding about material increase.
 
@@ -138,7 +138,7 @@ Participant-objection status: `not-sought`. No affected user challenged the anal
 
 Contestability status: `not-tested`. [Alchemy pull request 15](https://github.com/risaac09/alchemy/pull/15) added a GitHub issue route for corrections and field reports. The maintainer remained the review authority. No affected party tested whether the route was accessible, timely, or effective, and the test did not exercise a refusal route.
 
-## Adaptation and open follow-up
+## Adaptation and follow-up
 
 The assessor selected one README paragraph naming GitHub issues as the inbound route for corrections and field reports and linking to the PureLand journey and field-test form.
 
@@ -148,11 +148,17 @@ The assessor selected one README paragraph naming GitHub issues as the inbound r
 - Possible new harm: triage burden and an implied support promise that the honest account declines.
 - Observation window: 2026-08-24 through 2026-11-22.
 - Follow-up evidence: inbound-report count, handling burden, affected-user challenge, and possible new harm.
-- Current follow-up status: open. No follow-up finding is available.
+- Follow-up status: `closed-unmeasurable`. No follow-up finding is available.
 
 ### Addendum, 2026-09-04: a second inbound route
 
 The journey's Return station now names one free reading of a cleared field-test report as a route back to the maintainer, alongside the GitHub issue route this adaptation added. The two routes carry the same harm hypothesis recorded above, triage burden and an implied support promise. The second route adds one more: an offer to read can be received as an approach to sell, even when nothing is charged for the reading. The observation window is unchanged and still runs through 2026-11-22. Follow-up evidence now includes which route an inbound report arrives by. This addendum extends the follow-up's evidence list. It does not change what the executed adaptation was, and it produces no new finding.
+
+### Addendum, 2026-12-12: the window closed without a reading
+
+The observation window ended on 2026-11-22. No inbound-report count, handling burden, affected-user challenge, or new-harm reading was recorded during it, by either route. The follow-up is recorded as `closed-unmeasurable`, and every follow-up reading this report marked pending is now `unmeasurable`. Absence is not read as favorable: the record makes no finding that the routes were used or unused, or that they helped or harmed anyone.
+
+A later look at GitHub, on 2026-12-19, found no issue or pull request from anyone other than the maintainer in the Alchemy repository between 2026-08-24 and 2026-11-22. Reports through the Return station were not counted. This count covers one of the two routes, was read after the window closed, and leaves the status unchanged.
 
 ## Rights, privacy, and public return
 

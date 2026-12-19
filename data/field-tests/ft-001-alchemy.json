@@ -273,11 +273,11 @@
         "observed_at": "2026-08-24"
       },
       "follow_up": {
-        "status": "pending",
+        "status": "unmeasurable",
         "description": "Count inbound reports, response burden, and whether an affected user can use the route through 2026-11-22.",
         "observed_at": null
       },
-      "result": "pending",
+      "result": "unmeasurable",
       "evidence": ["https://github.com/risaac09/alchemy/pull/15"]
     }
   ],
@@ -290,9 +290,9 @@
         "shifted_burden": {"status": "observed", "description": "Users paid the time and possible loss created by settle, body-check, and decay rules.", "material_increase": null, "evidence": ["alchemy-honest-account", "alchemy-app-source"]}
       },
       "follow_up": {
-        "exposure": {"status": "pending", "description": "The correction route may make a user's public issue more visible; no affected-user submission has been observed.", "material_increase": null, "evidence": []},
-        "extractability": {"status": "pending", "description": "No follow-up evidence shows whether issue submissions create new reuse or aggregation paths.", "material_increase": null, "evidence": []},
-        "shifted_burden": {"status": "pending", "description": "No follow-up evidence shows the effort required for a user to file and pursue a correction.", "material_increase": null, "evidence": []}
+        "exposure": {"status": "unmeasurable", "description": "The correction route may make a user's public issue more visible; no affected-user submission has been observed.", "material_increase": null, "evidence": []},
+        "extractability": {"status": "unmeasurable", "description": "No follow-up evidence shows whether issue submissions create new reuse or aggregation paths.", "material_increase": null, "evidence": []},
+        "shifted_burden": {"status": "unmeasurable", "description": "No follow-up evidence shows the effort required for a user to file and pursue a correction.", "material_increase": null, "evidence": []}
       }
     },
     {
@@ -303,9 +303,9 @@
         "shifted_burden": {"status": "estimated", "description": "The visible skip kept submission optional; no visitor reported the practical burden.", "material_increase": null, "evidence": ["alchemy-funnel-source"]}
       },
       "follow_up": {
-        "exposure": {"status": "pending", "description": "The correction-route adaptation was not tested with funnel visitors.", "material_increase": null, "evidence": []},
-        "extractability": {"status": "pending", "description": "No follow-up evidence is available for funnel visitors.", "material_increase": null, "evidence": []},
-        "shifted_burden": {"status": "pending", "description": "No follow-up evidence is available for funnel visitors.", "material_increase": null, "evidence": []}
+        "exposure": {"status": "unmeasurable", "description": "The correction-route adaptation was not tested with funnel visitors.", "material_increase": null, "evidence": []},
+        "extractability": {"status": "unmeasurable", "description": "No follow-up evidence is available for funnel visitors.", "material_increase": null, "evidence": []},
+        "shifted_burden": {"status": "unmeasurable", "description": "No follow-up evidence is available for funnel visitors.", "material_increase": null, "evidence": []}
       }
     },
     {
@@ -316,9 +316,9 @@
         "shifted_burden": {"status": "observed", "description": "Past buyers had paid 29 dollars for the earlier product; the concept later returned as a free tool.", "material_increase": null, "evidence": ["alchemy-readme"]}
       },
       "follow_up": {
-        "exposure": {"status": "pending", "description": "The correction-route adaptation was not tested with past buyers.", "material_increase": null, "evidence": []},
-        "extractability": {"status": "pending", "description": "No follow-up evidence is available for past buyers.", "material_increase": null, "evidence": []},
-        "shifted_burden": {"status": "pending", "description": "No follow-up evidence is available for past buyers.", "material_increase": null, "evidence": []}
+        "exposure": {"status": "unmeasurable", "description": "The correction-route adaptation was not tested with past buyers.", "material_increase": null, "evidence": []},
+        "extractability": {"status": "unmeasurable", "description": "No follow-up evidence is available for past buyers.", "material_increase": null, "evidence": []},
+        "shifted_burden": {"status": "unmeasurable", "description": "No follow-up evidence is available for past buyers.", "material_increase": null, "evidence": []}
       }
     },
     {
@@ -329,9 +329,9 @@
         "shifted_burden": {"status": "unmeasurable", "description": "No embodied-service user reported time, risk, or relational burden.", "material_increase": null, "evidence": []}
       },
       "follow_up": {
-        "exposure": {"status": "pending", "description": "The correction-route adaptation was not tested with embodied-service users.", "material_increase": null, "evidence": []},
-        "extractability": {"status": "pending", "description": "No follow-up provider-side evidence is available.", "material_increase": null, "evidence": []},
-        "shifted_burden": {"status": "pending", "description": "No follow-up user evidence is available.", "material_increase": null, "evidence": []}
+        "exposure": {"status": "unmeasurable", "description": "The correction-route adaptation was not tested with embodied-service users.", "material_increase": null, "evidence": []},
+        "extractability": {"status": "unmeasurable", "description": "No follow-up provider-side evidence is available.", "material_increase": null, "evidence": []},
+        "shifted_burden": {"status": "unmeasurable", "description": "No follow-up user evidence is available.", "material_increase": null, "evidence": []}
       }
     },
     {
@@ -342,9 +342,9 @@
         "shifted_burden": {"status": "observed", "description": "The maintainer directed and reviewed the test and had no documented inbound field-report triage queue.", "material_increase": null, "evidence": []}
       },
       "follow_up": {
-        "exposure": {"status": "pending", "description": "The public correction route may expose more criticism or support expectations; no follow-up result is available.", "material_increase": null, "evidence": ["https://github.com/risaac09/alchemy/pull/15"]},
-        "extractability": {"status": "pending", "description": "No follow-up evidence shows a change in reuse of maintainer material.", "material_increase": null, "evidence": []},
-        "shifted_burden": {"status": "pending", "description": "Triage burden and implied support expectations remain the named possible new harm through the open window.", "material_increase": null, "evidence": []}
+        "exposure": {"status": "unmeasurable", "description": "The public correction route may expose more criticism or support expectations; no follow-up result is available.", "material_increase": null, "evidence": ["https://github.com/risaac09/alchemy/pull/15"]},
+        "extractability": {"status": "unmeasurable", "description": "No follow-up evidence shows a change in reuse of maintainer material.", "material_increase": null, "evidence": []},
+        "shifted_burden": {"status": "unmeasurable", "description": "Triage burden and implied support expectations remain the named possible new harm; the window closed without a reading.", "material_increase": null, "evidence": []}
       }
     }
   ],
@@ -427,16 +427,16 @@
       "basis": "Ninety days from the Alchemy pull request 15 merge, one named compost cycle"
     },
     "review_date": "2026-11-22",
-    "status": "open",
-    "evidence": ["Baseline: zero inbound field reports", "Alchemy pull request 15 merged as bf5e411", "2026-09-04: the journey Return station added a second inbound route, one free reading of a cleared report; follow-up evidence now includes which route a report arrives by"],
-    "finding": "The window remains open. No inbound-report count, handling burden, affected-user challenge, or outcome result is available."
+    "status": "closed-unmeasurable",
+    "evidence": ["Baseline: zero inbound field reports", "Alchemy pull request 15 merged as bf5e411", "2026-09-04: the journey Return station added a second inbound route, one free reading of a cleared report; follow-up evidence now includes which route a report arrives by", "2026-12-12: the window ended on 2026-11-22 with no follow-up reading recorded by either route", "2026-12-19: a later look at GitHub found no issue or pull request from anyone other than the maintainer in the Alchemy repository from 2026-08-24 through 2026-11-22; reports through the Return station were not counted"],
+    "finding": "The window closed on 2026-11-22 without a follow-up reading. No inbound-report count, handling burden, affected-user challenge, or new-harm reading was recorded, so the follow-up is closed-unmeasurable. Absence is not read as favorable."
   },
   "outcome": {
     "classification": "unmeasurable",
     "return_disposition": "public-return",
     "rationale": "The tested design hypothesis remains unmeasurable because FT-001 ran no ordinary-review or single-instrument comparator. The primary hypothesis is also unmeasurable because the record lacks a human Observe result, a predefined person-level action, an observed action follow-up, an affected-user challenge, a predefined materiality rule, and a completed observation window. It supports no attention-sovereignty result.",
     "causal_claim": false,
-    "causal_limitations": "The adaptation was selected after repository analysis, no comparison condition was run, and the follow-up window is open. A before-and-after impression would not establish causation.",
+    "causal_limitations": "The adaptation was selected after repository analysis, no comparison condition was run, and the follow-up window closed without a reading. A before-and-after impression would not establish causation.",
     "competing_explanations": [
       "The assessor's familiarity with both repositories may have produced the additional readings.",
       "The amount of review time may explain the additional readings.",

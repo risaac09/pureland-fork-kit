@@ -45,7 +45,7 @@ A practice-derived claim is not weaker than a synthesized one. It is a different
 
 Version 0.1 rests on one maintainer-side, AI-assisted partial dry run, [FT-001](research/field-tests/ft-001-alchemy.md). It is not independent. No human Observe result, affected-user challenge, independent reading, person-level action outcome, or causal result exists. No reliability, validity, or outcome estimate exists. Nothing here supports an average, composite score, threshold, benchmark, or certification.
 
-[CURRENT-EVIDENCE.md](CURRENT-EVIDENCE.md) holds the record itself, the [ledger](CURRENT-EVIDENCE.md#the-ledger), the open follow-up window, and what nobody observed. Those move there when a trial lands, in one place rather than several. The [version 0.2 gate](TESTING.md#provisional-version-02-planning-target) states its numbers once, in the testing program.
+[CURRENT-EVIDENCE.md](CURRENT-EVIDENCE.md) holds the record itself, the [ledger](CURRENT-EVIDENCE.md#the-ledger), the follow-up window, and what nobody observed. Those move there when a trial lands, in one place rather than several. The [version 0.2 gate](TESTING.md#provisional-version-02-planning-target) states its numbers once, in the testing program.
 
 ## AI-assisted research record
 

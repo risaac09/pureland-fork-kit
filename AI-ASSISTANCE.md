@@ -29,6 +29,19 @@ AI output is not a source. Cite the document that supports the claim. Every entr
 | Human review | Pending |
 | Sensitive material | The key from Subject 1 to the person is kept privately by the maintainer and is not in the repository |
 
+## 2026-12-12 FT-001 follow-up closed unmeasurable
+
+| Field | Record |
+|---|---|
+| Tool | Claude Code. The model attribution is carried by the commit trailer |
+| Task | 2026-12-12. Drafted for the maintainer's review: record FT-001's follow-up as `closed-unmeasurable` in the structured record, the report, and the ledger row after its window ended on 2026-11-22 with no reading, and link the two public-kit files the check reported as orphans |
+| Material provided | The repository at `3893103`. No participant material entered the session or the repository |
+| Source verification | `scripts/check_repo.py --fail-on-overdue-follow-up` exits 0 on the branch, with the record validated against `data/field-test.schema.json` |
+| Corrections after verification | None |
+| Resources | Not recorded |
+| Human review | The maintainer read the closing wording on 2026-12-19, kept it, and approved adding the later GitHub count, which Claude Code made through the GitHub API that day |
+| Sensitive material | None |
+
 ## 2026-10-13 plain-words page
 
 | Field | Record |
