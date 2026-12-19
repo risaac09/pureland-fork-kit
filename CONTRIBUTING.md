@@ -22,6 +22,8 @@ Do not submit participant material, direct or indirect identifying data, confide
 4. Run `python3 -m pip install -r requirements.txt`, then `python3 scripts/check_repo.py`.
 5. Submit a pull request using the template.
 
+Public prose follows the kit's [voice rules](.claude/public-kit/VOICE-RULES.md), and the README is checked against the [README shape](.claude/public-kit/README-SHAPE.md).
+
  A field-test record submitted as JSON has to clear the data boundary first. Read [data/README.md](data/README.md): it says what may not be committed and points at the schema the record must validate against.
 
 For a field test involving participant, client, confidential, community-held, or identifying material, the public issue is Stage 1 scoping only. Do not add evidence links or protected details. Stage 2 begins only after the maintainer establishes an appropriate private review channel and confirms the rights basis. See [RIGHTS-AND-CONSENT.md](RIGHTS-AND-CONSENT.md).

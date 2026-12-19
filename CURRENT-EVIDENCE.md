@@ -8,7 +8,7 @@ Every accepted field test lands here. No independent field trial has been accept
 
 | Date | Record | Context | Instrument and status | Contributor | What was not observed | Version |
 |---|---|---|---|---|---|---|
-| 2026-08-24 | [FT-001 report](research/field-tests/ft-001-alchemy.md), [structured record](data/field-tests/ft-001-alchemy.json) | The Alchemy repository, bounded by the assessor as seven public surfaces | Full method, recorded as `journey`; partial execution; follow-up open through 2026-11-22 | Maintainer's side, AI-assisted, not independent | Human Observe, affected-user challenge, independent reading, second reader, predefined person-level agency outcome, completed follow-up, causal effect, attention-sovereignty outcome | 62259ec |
+| 2026-08-24 | [FT-001 report](research/field-tests/ft-001-alchemy.md), [structured record](data/field-tests/ft-001-alchemy.json) | The Alchemy repository, bounded by the assessor as seven public surfaces | Full method, recorded as `journey`; partial execution; follow-up closed-unmeasurable, window through 2026-11-22 | Maintainer's side, AI-assisted, not independent | Human Observe, affected-user challenge, independent reading, second reader, predefined person-level agency outcome, completed follow-up, causal effect, attention-sovereignty outcome | 62259ec |
 
 FT-001 did observe one assessor-chosen seven-surface document set, separate access and reciprocity readings, a conflict between traceability and intentional deletion, one executed adaptation, and several method failures. Those failures are set out below.
 
@@ -44,11 +44,11 @@ The record cannot separate these explanations.
 - No affected user challenged the reading, correction route, refusal route, or proposed benefit.
 - The original test did not predefine a person-level agency action and materiality rule.
 
-## Adaptation and open follow-up
+## Adaptation and follow-up
 
 The assessor proposed an inbound route for field reports and corrections in the Alchemy repository. The owner approved and executed the change through [Alchemy pull request 15](https://github.com/risaac09/alchemy/pull/15), merged as `bf5e411` on 2026-08-24.
 
-The baseline was zero inbound reports, with pull requests deprioritized. The intended benefit was a visible correction and return route. Possible new harms are triage burden and an implied support promise. The observation window remains open; the ledger row above holds the date. Follow-up evidence will include the count of inbound reports and the burden of handling them. No follow-up or causal result is available.
+The baseline was zero inbound reports, with pull requests deprioritized. The intended benefit was a visible correction and return route. Possible new harms are triage burden and an implied support promise. The observation window closed without a reading; the ledger row above holds the date. No count of inbound reports or burden of handling them was recorded, so the follow-up is `closed-unmeasurable`. A later look at GitHub, on 2026-12-19, found no issue or pull request from anyone other than the maintainer in the Alchemy repository between 2026-08-24 and 2026-11-22. Reports through the Return station were not counted. No follow-up or causal result is available.
 
 ## Absent evidence
 
