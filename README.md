@@ -13,6 +13,12 @@ This is version 0.1. Its instruments are unvalidated. It does not certify that a
 
 The public site follows `main`. The [changelog](CHANGELOG.md) distinguishes unreleased work from tagged releases.
 
+## Start with the short tool
+
+[Before you paste](https://risaac09.github.io/pureland-fork-kit/v2/) checks one thing you do with an AI tool for consent, sharing and authorship. It gives you the first gap to close and a template that closes it. It keeps no record and gives no score. The [files are in v2](v2/README.md), ready to copy.
+
+The rest of this page describes the full method.
+
 ## Start with your own practice
 
 Run the six steps in order: Scope, Attend, Read, Trace, Adapt, Report.

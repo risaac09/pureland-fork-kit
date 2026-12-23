@@ -16,6 +16,19 @@ An absent resources line reads as not recorded, never as none.
 
 AI output is not a source. Cite the document that supports the claim. Every entry below is written against this rule, and [RESEARCH-STATUS.md](RESEARCH-STATUS.md) points here rather than restating it.
 
+## 2026-12-23 v2, the short tool
+
+| Field | Record |
+|---|---|
+| Tool | Claude Code. The model attribution is carried by the commit trailer |
+| Task | 2026-12-23. On the maintainer's request for a simple v2 without the research apparatus, covering consent, data sharing and authorship, draft the page, its questions and advice, the four templates and the test in `v2/` and `scripts/test_v2.py`, and link them from the kit |
+| Material provided | The repository at `50a48fb`. No participant material entered the session or the repository |
+| Source verification | The questions and templates were condensed from `RIGHTS-AND-CONSENT.md`, `EXTRACTION-CHECK.md`, `AI-SYSTEM-ANNEX.md` and `templates/consent-register.md`. No outside source was consulted and no legal review was made. The page was driven in Chromium at desktop and phone widths |
+| Corrections after verification | None |
+| Resources | Not recorded |
+| Human review | Pending. No first-time reader has used the tool |
+| Sensitive material | None |
+
 ## 2026-12-12 private person named as Subject 1
 
 | Field | Record |

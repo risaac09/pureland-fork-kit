@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Before you paste: a PureLand tool</title>
+  <meta name="description" content="Check one thing you do with an AI tool for consent, sharing and authorship. Get the first gap to close and a template that closes it. No account, no score.">
+  <script>try { var t = localStorage.getItem('pureland-theme'); if (t === 'paper' || t === 'ink') document.documentElement.dataset.theme = t; } catch (e) { /* Storage is optional. */ }</script>
+  <link rel="stylesheet" href="../design/tokens.css">
+  <link rel="stylesheet" href="../design/styles.css">
+  <link rel="stylesheet" href="tool.css">
+  <script src="../design/theme.js" defer></script>
+  <script src="tool.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap tool-wrap">
+  <header class="masthead">
+    <a class="brand" href="../index.html" aria-label="PureLand front page">
+      <svg viewBox="0 0 100 110" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"><path d="M50 95V57 M50 57C40 45 32 33 26 19 M50 57C60 45 68 33 74 19"/></svg>
+      <span class="brand-name">PureLand</span>
+    </a>
+    <nav aria-label="Main navigation"><a href="#templates">Templates</a></nav>
+    <button class="theme" id="theme-toggle" aria-label="Change color theme" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 3a7 7 0 0 1 0 14Z" fill="currentColor"/></svg></button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="tool-hero">
+      <h1>Before you paste</h1>
+      <p class="hero-lead">Pick one thing you do with an AI tool. Answer a few questions about whose material it is, where it goes and who made the result. You get the first gap to close, and a template to close it with.</p>
+      <p class="small secondary">Your answers stay in this page. Closing it clears them.</p>
+    </section>
+
+    <noscript><p class="practice-note">The questions need JavaScript. The templates do not: <a href="templates/1-ask.md">ask</a>, <a href="templates/2-share.md">share</a>, <a href="templates/3-credit.md">credit</a>, <a href="templates/4-agree.md">agree</a>.</p></noscript>
+
+    <form id="check" hidden novalidate>
+      <section class="tool-part" aria-labelledby="h-what">
+        <h2 id="h-what">What you do</h2>
+        <label class="field" for="what">One thing, in one sentence</label>
+        <input id="what" type="text" autocomplete="off" placeholder="I paste meeting notes in to get a summary" aria-describedby="what-help">
+        <p class="small secondary" id="what-help">Leave out names and private details.</p>
+        <label class="field" for="tool">The tool</label>
+        <input id="tool" type="text" autocomplete="off" placeholder="The chatbot on my work account">
+        <div id="q-setup"></div>
+      </section>
+      <section class="tool-part" id="part-consent" aria-labelledby="h-consent">
+        <h2 id="h-consent">Consent</h2>
+        <p class="secondary">Whose material is it, and what did they say yes to?</p>
+        <div id="q-consent"></div>
+      </section>
+      <section class="tool-part" aria-labelledby="h-sharing">
+        <h2 id="h-sharing">Sharing</h2>
+        <p class="secondary">What leaves your hands, and what happens to it there?</p>
+        <div id="q-sharing"></div>
+      </section>
+      <section class="tool-part" aria-labelledby="h-authorship">
+        <h2 id="h-authorship">Authorship</h2>
+        <p class="secondary">Who made the result, and who answers for it?</p>
+        <div id="q-authorship"></div>
+      </section>
+      <button class="button" type="submit">Show me what to do first</button>
+    </form>
+
+    <section class="tool-part" id="result" tabindex="-1" aria-labelledby="h-result" hidden>
+      <h2 id="h-result">Start here</h2>
+      <div id="result-body"></div>
+      <div class="tool-actions"><button class="tool-button" type="button" id="copy-result">Copy this list</button><button class="tool-button" type="button" id="restart">Start over</button></div>
+    </section>
+
+    <section class="tool-part" id="templates" aria-labelledby="h-templates">
+      <h2 id="h-templates">Templates</h2>
+      <p class="secondary">Use any of these on its own. What you typed above is filled in. The rest, in brackets, is yours to write.</p>
+      <div id="cards"></div>
+    </section>
+    <p class="visually-hidden" id="status" role="status"></p>
+  </main>
+  <footer class="footer">
+    <p class="small secondary">Nobody has tested this tool yet. It is not legal advice, and it cannot tell you that something is safe. Text is CC BY-SA 4.0 and code is MIT, so copy it and change it. <a href="https://github.com/risaac09/pureland-fork-kit/tree/main/v2">Get the files</a>. <a href="../index.html">The full PureLand method</a>.</p>
+  </footer>
+</div>
+<!-- Copies of v2/templates/. Edit those files, then run: python3 scripts/test_v2.py --sync -->
+<script type="text/plain" id="tpl-1-ask">
+# Can I use this?
+
+One person, one use. Fill in the brackets, then send it. Keep the answer private.
+
+Hi [name],
+
+I would like to use [your message, photo, recording or idea] for this: [what I do].
+
+- The tool: [tool]
+- What I would put in: [the exact parts]
+- What the company keeps, and for how long: [what I found, or "I could not find out"]
+- Whether it can train AI on it: [yes, no, or "I could not find out"]
+- Who will see the result: [names or audience]
+
+Please answer each line on its own. A yes to one line covers that line only.
+
+- Put it into the tool: yes / no / not yet
+- Show the result to the people above: yes / no / not yet
+- Name me: yes / no / not yet
+- Let it be used to train AI: yes / no / not yet
+
+No is a fine answer. If you say no, I will [what I will do instead].
+
+You can change your mind later by telling me. I will stop and delete what I hold. I cannot pull back [what will already be out of my hands].
+
+[my name], [date]
+</script>
+<script type="text/plain" id="tpl-2-share">
+# What goes into this tool
+
+One tool, one use. Fill it in once, then check it before you paste.
+
+- What I do: [what I do]
+- The tool, and which account or plan: [tool]
+
+What goes in: [the least that does the job]
+
+What stays out: [names, health or money details, passwords, other people's messages]
+
+What the company says, from its own page or settings:
+
+- Keeps what I put in: [yes, no, or "I could not find out"], for [how long]
+- Trains AI on it: [yes, no, or "I could not find out"]
+- Lets its staff or partners read it: [yes, no, or "I could not find out"]
+- How I delete it: [steps]
+- Where I read this: [link]
+
+Settings I changed: [setting, or none]
+
+Checked by [my name] on [date]. Check again on [later date], or when the tool, the plan or the terms change.
+</script>
+<script type="text/plain" id="tpl-3-credit">
+# Who made this
+
+Attach one of these to the finished thing. Use the short one unless someone would want to know more.
+
+## Short
+
+Made by [my name], using [tool] to [draft, edit, transcribe, translate, make images]. [Who checked it] checked it and answers for it.
+
+## Full
+
+- What I do: [what I do]
+- The person who answers for this: [my name]
+- What people did: [ideas, writing, choices, final edit]
+- What AI did: [tool], used to [task]
+- What was checked, and by whom: [facts, quotes, names, numbers]
+- Whose words, images or ideas are in it: [people, named the way they asked to be]
+- Who chose to stay unnamed: ["some contributors asked not to be named", or none]
+- What nobody here can trace: the material the AI learned from
+
+Questions or corrections go to: [contact]
+
+[date]
+</script>
+<script type="text/plain" id="tpl-4-agree">
+# How we use AI together
+
+For a team, a class, a family or a project. Fill it in together. Keep it to one page.
+
+- What this covers: [what I do]
+- The tools we use for it: [tool]
+
+What we may put in: [list]
+
+What we never put in: [list]
+
+Whose yes we need first, and who asks: [people, and the person who asks]
+
+How we tell people AI was used: [where, and in what words]
+
+Who checks the result and answers for it: [name or role]
+
+How anyone here can object, and what stops while we talk: [how, and what pauses]
+
+What happens to someone who says no: [the other way to take part, at no cost to them]
+
+Where we disagree: [write it down, or "nothing raised so far"]
+
+Agreed by [names] on [date]. We look again on [later date].
+</script>
+</body>
+</html>

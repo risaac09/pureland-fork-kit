@@ -4,6 +4,10 @@ The toolbox is the forkable part of PureLand. It contains the instruments, templ
 
 Everything listed here is an instrument. The repository's two readerships, the human lane and the agent lane, are architecture rather than instruments, and the [crosswalk](CROSSWALK.md) sets them against each other.
 
+## Check one AI habit
+
+- [v2/README.md](v2/README.md): the short tool and four one-page templates for consent, sharing and authorship. It stands apart from the six steps, includes no Attend, and produces no field-test record. It has failed its own test if people finish it and neither change what they do nor use a template, or if they read an empty list of gaps as proof that a practice is safe.
+
 ## Run the method
 
 - [METHOD.md](METHOD.md): the six steps, run in order: Scope, Attend, Read, Trace, Adapt, Report.
