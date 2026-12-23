@@ -1,33 +1,41 @@
 /* The v2 tool. Colors and type come from design/tokens.css. */
 .tool-wrap { max-width: 46rem; }
-.tool-hero { padding-block: 3rem 1rem; }
+.tool-wrap .masthead { justify-content: space-between; }
+.tool-wrap h1:focus { outline: none; }
+.tool-hero { padding-block: 3rem 2.5rem; }
 .tool-hero h1 { font-size: clamp(2.8rem, 9vw, 4.4rem); }
 .tool-hero .hero-lead { max-width: none; }
-.tool-hero .small { margin-top: 1rem; }
+.tool-hero > .small { margin-top: 1rem; }
 .tool-part { padding-block: 2.25rem; border-top: 1px solid var(--line); }
-.tool-hero + form .tool-part:first-child, noscript + form .tool-part:first-child { margin-top: 1.5rem; }
-.tool-part:focus { outline: none; }
 .tool-part h2 { font-size: clamp(2rem, 6vw, 2.6rem); margin-bottom: .5rem; }
-.field { display: block; margin-top: 1.25rem; font-weight: 500; }
-.tool-wrap :is(input[type="text"], textarea) { width: 100%; margin-top: .4rem; padding: .75rem .9rem; font: 1rem/1.5 var(--font-body); color: var(--text); background: var(--surface); border: 1px solid var(--control-line); border-radius: 2px; }
-.tool-wrap ::placeholder { color: var(--secondary); opacity: 1; }
+.field { display: block; margin-top: 1.5rem; font-weight: 500; }
+.tool-wrap :is(input, textarea) { width: 100%; margin-top: .4rem; padding: .75rem .9rem; font: 1rem/1.5 var(--font-body); color: var(--text); background: var(--surface); border: 1px solid var(--control-line); border-radius: 2px; }
 .tool-wrap :is(input, textarea):focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .tool-wrap textarea { min-height: 24rem; resize: vertical; font-size: .9375rem; }
-.question { border: 0; margin: 1.5rem 0 0; padding: 0; min-width: 0; }
-.question legend { padding: 0; font-weight: 500; }
-.question .small { margin-top: .2rem; }
-.choices { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
-.choices label { position: relative; cursor: pointer; }
-.choices input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
-.choices span { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1.1rem; border: 1px solid var(--control-line); border-radius: 2px; }
-.choices input:checked + span { background: var(--primary); color: var(--on-primary); border-color: var(--primary); text-decoration: underline; text-underline-offset: .25em; }
-.choices input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
-form > .button { margin-block: .5rem 2.5rem; }
+.examples { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.examples .tool-button { font-size: .875rem; text-align: left; }
+#start .button { margin-top: 1.75rem; }
+#question { border-top: 0; padding-block: 3rem 5rem; }
+:is(#question, #result) h1 { font-size: clamp(2.1rem, 7vw, 3rem); line-height: 1.1; letter-spacing: -.02em; }
+#question .label { margin-bottom: 1rem; }
+#help { margin-top: 1rem; }
+#help:empty { display: none; }
+.choices { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.choices button { flex: 1 1 5.5rem; min-height: 56px; padding: .6rem 1.1rem; color: var(--text); background: transparent; border: 1px solid var(--control-line); border-radius: 2px; }
+/* Touch screens keep a hover after a tap, which would make the next question look answered. */
+@media (hover: hover) { .choices button:not([aria-pressed="true"]):hover { border-color: var(--text); background: var(--surface); } }
+.choices button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); text-decoration: underline; text-underline-offset: .25em; }
+.tool-link { min-height: 44px; padding: 0; color: var(--text); background: none; border: 0; text-decoration: underline; text-underline-offset: .25em; }
+#back { margin-top: 1.5rem; }
+#result { border-top: 0; }
+#result h1 { margin-bottom: 1rem; }
 .first { padding: 1.25rem 1.4rem; background: var(--surface); border-left: 2px solid var(--accent-text); }
 .first p:first-child { font-size: 1.2rem; }
-#result h3 { font-size: 1.6rem; margin: 1.75rem 0 .25rem; }
+#result h2 { font-size: 1.6rem; margin: 2rem 0 .25rem; }
 #result ul { margin: 0; padding: 0; list-style: none; }
 #result li { padding-block: .8rem; border-bottom: 1px solid var(--line); }
+.answer { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; align-items: center; }
+.blanks { margin-top: .5rem; }
 .tool-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
 .tool-button { min-height: 44px; padding: .5rem 1rem; color: var(--text); background: transparent; border: 1px solid var(--control-line); border-radius: 2px; }
 .tool-button:hover { border-color: var(--text); }
@@ -38,4 +46,4 @@ form > .button { margin-block: .5rem 2.5rem; }
 .card summary strong { display: block; font: 600 1.6rem/1.15 var(--font-display); }
 .card-body { padding-bottom: 1.5rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-@media print { .tool-hero, form, .tool-actions, .card:not([open]), .skip { display: none; } }
+@media print { #intro, #question, #result details, .tool-actions, .card:not([open]), .skip { display: none; } }

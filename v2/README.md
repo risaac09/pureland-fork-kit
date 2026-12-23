@@ -15,8 +15,12 @@ There is no account and no score. The page has no code that sends or saves your 
 
 Nobody has tested this tool yet. It is a prompt for a decision, and it is neither legal advice nor proof that a practice is safe. "v2" names this shorter edition. The kit's release number and its [evidence](../CURRENT-EVIDENCE.md) have not changed.
 
+## Test it before you add to it
+
+[Watch five people use it](TEST-IT.md) is a one-page script. The next change should come from what they do.
+
 ## Make it yours
 
-Copy the `v2/` and `design/` folders together. The questions and the advice are plain text at the top of [tool.js](https://github.com/risaac09/pureland-fork-kit/blob/main/v2/tool.js). The templates appear twice, in `templates/` and inside `index.html`, and `python3 scripts/test_v2.py --sync` copies the first into the second.
+Copy the `v2/` and `design/` folders together. The questions, examples and advice are plain text at the top of [tool.js](https://github.com/risaac09/pureland-fork-kit/blob/main/v2/tool.js). The templates appear twice, in `templates/` and inside `index.html`, and `python3 scripts/test_v2.py --sync` copies the first into the second.
 
 Text is CC BY-SA 4.0 and code is MIT. See the [license boundaries](../LICENSE.md). The full method, for a recorded inquiry, is in [METHOD.md](../METHOD.md).

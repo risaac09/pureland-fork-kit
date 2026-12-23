@@ -23,8 +23,8 @@ AI output is not a source. Cite the document that supports the claim. Every entr
 | Tool | Claude Code. The model attribution is carried by the commit trailer |
 | Task | 2026-12-23. On the maintainer's request for a simple v2 without the research apparatus, covering consent, data sharing and authorship, draft the page, its questions and advice, the four templates and the test in `v2/` and `scripts/test_v2.py`, and link them from the kit |
 | Material provided | The repository at `50a48fb`. No participant material entered the session or the repository |
-| Source verification | The questions and templates were condensed from `RIGHTS-AND-CONSENT.md`, `EXTRACTION-CHECK.md`, `AI-SYSTEM-ANNEX.md` and `templates/consent-register.md`. No outside source was consulted and no legal review was made. The page was driven in Chromium at desktop and phone widths |
-| Corrections after verification | None |
+| Source verification | The questions and templates were condensed from `RIGHTS-AND-CONSENT.md`, `EXTRACTION-CHECK.md`, `AI-SYSTEM-ANNEX.md` and `templates/consent-register.md`. The second round drew on published guidance about form design, valid consent, survey wording, usability testing and AI authorship, read only as web search summaries because the session could not open the pages. That guidance is therefore not cited in `PROVENANCE.md`. No legal review was made. The page was driven in Chromium at desktop and phone widths |
+| Corrections after verification | The first draft showed every question at once, asked two things in its training question, asked a question another answer already covered, and copied instructions into the message a person would send. A second draft let a tap highlight carry over to the next question on touch screens. All were corrected |
 | Resources | Not recorded |
 | Human review | Pending. No first-time reader has used the tool |
 | Sensitive material | None |

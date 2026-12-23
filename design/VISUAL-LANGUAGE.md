@@ -7,7 +7,7 @@ Field & Form replaced Ink & Bone on 2026-09-14. Ink & Bone, its tokens, and its 
 ## Principles
 
 1. **Quiet over grabby.** PureLand studies attention extraction, so its visuals must not practice it. Muted color, generous space, no saturated attention-bait, no manufactured scroll distance, and no motion the reader did not ask for.
-2. **The method first.** The first screen says what PureLand is and offers one action. The six steps come next, then the evidence, then the ways to use the method. Framing waits.
+2. **One action first.** The first screen says what PureLand is and offers one main action, the short tool in `v2/`. The six steps come next, then the evidence, then the ways to use the method. Framing waits.
 3. **Archival honesty.** Monospace labels for record fields, hairline rules, roman numerals on the six steps, and an annotated specimen plate for the mark. Records look inspectable, not designed to persuade.
 4. **Revision stays visible.** Corrections remain in the record rather than disappearing, and absence is stated wherever nobody has observed something.
 5. **Nothing certifies.** No badges, seals, trophies, or score-like emblems. Green is the project's identity color, never a mark of success or validation, and a text label carries the meaning wherever color appears.
