@@ -16,6 +16,19 @@ An absent resources line reads as not recorded, never as none.
 
 AI output is not a source. Cite the document that supports the claim. Every entry below is written against this rule, and [RESEARCH-STATUS.md](RESEARCH-STATUS.md) points here rather than restating it.
 
+## 2026-12-27 instruction file for coding agents
+
+| Field | Record |
+|---|---|
+| Tool | Claude Code. The model attribution is carried by the commit trailer |
+| Task | 2026-12-27. Add `CLAUDE.md`, which points a coding agent to the rules the repository already states |
+| Material provided | The repository at `50a48fb` |
+| Source verification | Each line restates a rule in `llms.txt`, `CURRENT-EVIDENCE.md`, `CONTRIBUTING.md`, or this file. `scripts/check_repo.py` and the unit tests pass |
+| Corrections after verification | None |
+| Resources | Not recorded |
+| Human review | Pending |
+| Sensitive material | None involved |
+
 ## 2026-12-12 private person named as Subject 1
 
 | Field | Record |
